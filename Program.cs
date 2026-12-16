@@ -13,8 +13,12 @@ Musica musica2 = new Musica();
 musica2.nome = "Meu erros";
 musica2.artista = "Rogerio";
 musica2.duracao = 11;
-musica2.disponivel = true;
+musica2.disponivel = false;
 
-Console.WriteLine($"Musica : {musica.nome}");
+
+musica.ExibirFichaTecnica();
+musica2.ExibirFichaTecnica();
+
+
 
 Console.ReadKey();

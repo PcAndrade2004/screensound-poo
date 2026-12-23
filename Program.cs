@@ -4,16 +4,16 @@ Console.WriteLine("Screen Sound");
 
 // Criando o objeto Musica
 Musica musica = new Musica();
-musica.nome = "Resenha 011";
-musica.artista = "Geral";
-musica.duracao = 12;
-musica.disponivel = true;
+musica.Nome = "Resenha 011";
+musica.Artista = "Geral";
+musica.Duracao = 12;
+musica.Disponivel = true;
 
 Musica musica2 = new Musica();
-musica2.nome = "Meu erros";
-musica2.artista = "Rogerio";
-musica2.duracao = 11;
-musica2.disponivel = false;
+musica2.Nome = "Meu erros";
+musica2.Artista = "Rogerio";
+musica2.Duracao = 11;
+musica2.Disponivel = false;
 
 
 musica.ExibirFichaTecnica();

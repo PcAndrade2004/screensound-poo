@@ -8,6 +8,7 @@ musica.Nome = "Resenha 011";
 musica.Artista = "Geral";
 musica.Duracao = 12;
 musica.Disponivel = true;
+Console.WriteLine(musica.DescricaoResumida);
 
 Musica musica2 = new Musica();
 musica2.Nome = "Meu erros";

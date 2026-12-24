@@ -15,10 +15,7 @@ musica2.Artista = "Rogerio";
 musica2.Duracao = 11;
 musica2.Disponivel = false;
 
-
 musica.ExibirFichaTecnica();
 musica2.ExibirFichaTecnica();
-
-
 
 Console.ReadKey();

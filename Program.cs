@@ -2,21 +2,16 @@
 
 Console.WriteLine("Screen Sound");
 
-// Criando o objeto Musica
-Musica musica = new Musica();
-musica.Nome = "Resenha 011";
-musica.Artista = "Geral";
-musica.Duracao = 12;
-musica.Disponivel = true;
-Console.WriteLine(musica.DescricaoResumida);
+Album albumDoQueen = new Album();
+albumDoQueen.Nome = "A night at te opera";
+
+Musica musica1 = new Musica();
+musica1.Nome = "Love of my life";
 
 Musica musica2 = new Musica();
-musica2.Nome = "Meu erros";
-musica2.Artista = "Rogerio";
-musica2.Duracao = 11;
-musica2.Disponivel = false;
+musica2.Nome = "Bohemian Rhapsody";
 
-musica.ExibirFichaTecnica();
-musica2.ExibirFichaTecnica();
+albumDoQueen.AdicionarMusica(musica1);
+albumDoQueen.AdicionarMusica(musica2);
 
 Console.ReadKey();

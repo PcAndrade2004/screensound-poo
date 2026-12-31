@@ -7,7 +7,7 @@ namespace ScreenSound
     internal class Banda
     {
 
-        private List<Album> albuns = new List<Album>();
+        public List<Album> albuns = new List<Album>();
         public string Nome { get;}
 
         // Construtor

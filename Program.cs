@@ -26,6 +26,9 @@ musica2.ExibirFichaTecnica();
 albumDoQueen.ExibirMusicasDoAlbum();
 queen.ExibirDiscografia();
 
+Busca busca1 = new Busca();
+busca1.buscar(queen, "A night at te opera");
+
 
 
 

@@ -2,6 +2,7 @@
 
 Console.WriteLine("Screen Sound");
 
+
 Genero rock = new Genero();
 rock.GeneroMusica = "Rock";
 
@@ -21,8 +22,12 @@ musica2.genero = rock;
 albumDoQueen.AdicionarMusica(musica1);
 albumDoQueen.AdicionarMusica(musica2);
 
-albumDoQueen.ExibirMusicasDoAlbum();
-musica1.ExibirFichaTecnica();
+Banda queen = new Banda();
+queen.Nome = "Queen";
+queen.AdicionarAlbum(albumDoQueen);
+
+queen.ExibirDiscografia();
+
 
 
 

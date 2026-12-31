@@ -25,7 +25,7 @@ namespace ScreenSound
 
         public void ExibirMusicasDoAlbum()
         {
-            Console.WriteLine($"Lista de Músicas do albúm {Nome} \n");
+            Console.WriteLine($"\nLista de Músicas do albúm: ( {Nome} )");
             foreach(var musica in musicas) 
             {
                 Console.WriteLine($"Música: {musica.Nome}");

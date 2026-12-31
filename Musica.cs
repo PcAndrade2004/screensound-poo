@@ -6,6 +6,7 @@ namespace ScreenSound
 {
     internal class Musica
     {
+        public Genero genero { get; set; }
 
         public string Nome { get; set; }
         public string Artista { get; set; }
@@ -24,6 +25,7 @@ namespace ScreenSound
             Console.WriteLine($"Nome: {Nome}");
             Console.WriteLine($"Artista: {Artista}");
             Console.WriteLine($"Duração: {Duracao}");
+            Console.WriteLine($"Genero: {genero.GeneroMusica}");
             if (Disponivel)
             {
                 Console.WriteLine("Disponivel no plano.");

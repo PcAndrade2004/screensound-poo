@@ -22,7 +22,7 @@ namespace ScreenSound
             {
                 Console.WriteLine($"Música: {musica.Nome}");
             }
-            Console.WriteLine($"Para ouvir esse albúm inteiro você precisa de {DuracaoTotal}");
+            Console.WriteLine($"Para ouvir esse albúm inteiro você precisa de: {DuracaoTotal}");
         }
     }
 }

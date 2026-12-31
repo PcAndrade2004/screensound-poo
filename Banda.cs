@@ -8,11 +8,18 @@ namespace ScreenSound
     {
 
         private List<Album> albuns = new List<Album>();
-        public string Nome { get; set; }
+        public string Nome { get;}
+
+        // Construtor
+        public Banda (string nome)
+        {
+            Nome = nome;
+        }
         public void AdicionarAlbum(Album album)
         {
             albuns.Add(album);
         }
+
 
         public void ExibirDiscografia()
         {

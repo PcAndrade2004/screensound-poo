@@ -9,7 +9,7 @@ namespace ScreenSound
         public Genero genero { get; set; }
 
         public string Nome { get; set; }
-        public string Artista { get; set; }
+        public Banda Artista { get; }
         public int Duracao { get; set; }
         public bool Disponivel { get; set; }
         public string DescricaoResumida 
@@ -18,6 +18,13 @@ namespace ScreenSound
             {
                 return $"A musica {Nome} pertence á banda {Artista}";
             }
+        }
+
+        // Construtor
+        public Musica (Banda artista, string nome)
+        {
+            Artista = artista;
+            Nome = nome;
         }
 
         public void ExibirFichaTecnica()

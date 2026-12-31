@@ -6,7 +6,7 @@ namespace ScreenSound
 {
     internal class Album
     {
-        private List<Musica> musicas = new List<Musica>();
+        public List<Musica> musicas = new List<Musica>();
         public string Nome { get; set; }
         public int DuracaoTotal => musicas.Sum(m => m.Duracao);
 

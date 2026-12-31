@@ -23,5 +23,20 @@ namespace ScreenSound
             return null;
         }
 
+        public Musica BuscarMusica(Album albuns, string nome)
+        {
+            foreach (Musica m in albuns.musicas)
+            {
+                if(m.Nome.Contains(nome))
+                {
+                    Console.WriteLine($"Música encontrada: {m.Nome}");
+                    return m;
+                }  
+            }
+
+            Console.WriteLine("Música não encontrada!");
+            return null;
+        }
+
     }
 }

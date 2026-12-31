@@ -29,6 +29,11 @@ queen.ExibirDiscografia();
 Busca busca1 = new Busca();
 busca1.buscar(queen, "A night at te opera");
 
+Busca buscaMusica = new Busca();
+buscaMusica.BuscarMusica(albumDoQueen, "Love of my life");
+
+
+
 
 
 

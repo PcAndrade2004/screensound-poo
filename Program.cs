@@ -33,6 +33,13 @@ Busca buscaMusica = new Busca();
 buscaMusica.BuscarMusica(albumDoQueen, "Love of my life");
 
 
+Console.WriteLine("\n===== Informações Usuário =======\n");
+Usuario usuario1 = new Usuario("Paulo Cesar", "pcandradeoliveira@gmail.com", "040704Pc");
+usuario1.ExibirCadastroUsuario();
+usuario1.AlterarSenha("12345678");
+
+
+
 
 
 

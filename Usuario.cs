@@ -8,7 +8,7 @@ namespace ScreenSound
     {
         public string Nome { get; }
         public string Email { get; set; }
-        private string Senha { get; set; }
+        private string Senha { get; }
 
         public Usuario(string nome, string email, string SenhaInicial)
         {
